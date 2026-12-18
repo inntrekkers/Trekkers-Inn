@@ -1,0 +1,3 @@
+/rooms.html    /#rooms    301
+/rooms         /#rooms    301
+/index.html    /          301
